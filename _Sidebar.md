@@ -1,0 +1,1 @@
+[サイドバーを編集](https://github.com/mignotte92/rpgmakermv-plugins/wiki/_Sidebar/_edit)
