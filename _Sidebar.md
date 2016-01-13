@@ -1,1 +1,1 @@
-[Home](https://github.com/mignotte92/rpgmakermv-plugins/wiki/Home)
+[[Home]]
