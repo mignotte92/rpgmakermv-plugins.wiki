@@ -1,1 +1,1 @@
-Welcome to the rpgmakermv-plugins wiki!
+各プラグインについての情報を載せていこうと思います。
